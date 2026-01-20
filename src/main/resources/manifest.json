@@ -1,0 +1,18 @@
+{
+    "Group": "Hytech",
+    "Name": "Hytech-Core",
+    "Version": "0.0.1",
+    "Description": "Core library mod for Hytech modding projects",
+    "Authors": [
+        {
+            "Name": "Hytech Team"
+        }
+    ],
+    "Website": "github.com/Hytech-Agent",
+    "ServerVersion": "*",
+    "Dependencies": {},
+    "OptionalDependencies": {},
+    "DisabledByDefault": false,
+    "Main": "com.hytech.core.HytechCore",
+    "IncludesAssetPack": true
+}
